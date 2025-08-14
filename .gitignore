@@ -1,0 +1,16 @@
+# Host test build
+tests/test_modbus
+*.o
+*.d
+
+# STM32CubeIDE / Eclipse
+Debug/
+Release/
+.settings/
+*.launch
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
